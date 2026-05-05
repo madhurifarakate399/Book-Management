@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Book - BookShare</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">BookShare</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="browse.html">Browse Books</a></li>
+                <li><a href="add-book.html">Add Book</a></li>
+                <li><a href="profile.html">My Profile</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Add a Book</h1>
+        
+        <section class="add-book-section">
+            <form action="#" method="post" class="add-book-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="title">Book Title *</label>
+                        <input type="text" id="title" name="title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="author">Author *</label>
+                        <input type="text" id="author" name="author" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="isbn">ISBN (optional)</label>
+                        <input type="text" id="isbn" name="isbn">
+                    </div>
+                    <div class="form-group">
+                        <label for="genre">Genre *</label>
+                        <select id="genre" name="genre" required>
+                            <option value="">Select Genre</option>
+                            <option value="fiction">Fiction</option>
+                            <option value="non-fiction">Non-Fiction</option>
+                            <option value="mystery">Mystery</option>
+                            <option value="romance">Romance</option>
+                            <option value="sci-fi">Science Fiction</option>
+                            <option value="fantasy">Fantasy</option>
+                            <option value="biography">Biography</option>
+                            <option value="history">History</option>
+                            <option value="self-help">Self-Help</option>
+                            <option value="textbook">Textbook</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="condition">Book Condition *</label>
+                        <select id="condition" name="condition" required>
+                            <option value="">Select Condition</option>
+                            <option value="excellent">Excellent</option>
+                            <option value="good">Good</option>
+                            <option value="fair">Fair</option>
+                            <option value="poor">Poor</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="sharing-type">Sharing Type *</label>
+                        <select id="sharing-type" name="sharing-type" required>
+                            <option value="">Select Type</option>
+                            <option value="exchange">Exchange</option>
+                            <option value="donate">Donate</option>
+                            <option value="lend">Lend</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" name="description" placeholder="Provide a brief description of the book, its condition, or any special notes..."></textarea>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="location">Your Location *</label>
+                        <input type="text" id="location" name="location" placeholder="City, State" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact">Contact Information *</label>
+                        <input type="text" id="contact" name="contact" placeholder="Email or Phone" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="cover-image">Book Cover Image (optional)</label>
+                    <input type="file" id="cover-image" name="cover-image" accept="image/*">
+                </div>
+                
+                <div class="form-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms" style="display: inline; margin-left: 0.5rem;">I agree to the terms and conditions</label>
+                </div>
+                
+                <button type="submit" class="btn">Add Book</button>
+            </form>
+        </section>
+        
+        <section class="guidelines">
+            <h2>Sharing Guidelines</h2>
+            <ul>
+                <li>Ensure the book is in the condition you described</li>
+                <li>Provide accurate contact information for exchanges</li>
+                <li>Respect other users and respond promptly to requests</li>
+                <li>Books should be appropriate for all ages unless clearly marked</li>
+                <li>Remove any personal markings before sharing</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 BookShare. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
