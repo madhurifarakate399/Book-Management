@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Book Sharing Platform</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: url('https://static.toiimg.com/thumb/msid-122882027,imgsize-216796,width-400,resizemode-4/122882027.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .signup-container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 16px;
+            box-shadow: 0 4px 32px 0 rgba(31, 38, 135, 0.18);
+            width: 100%;
+            max-width: 420px;
+            height: 580px;
+            padding: 40px 45px;
+            color: #333;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .signup-logo {
+            width: 120px;
+            margin-bottom: 10px;
+        }
+        .signup-title {
+            font-size: 1.7em;
+            font-weight: bold;
+            color: #e67e22;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+        .signup-subtitle {
+            font-size: 1.1em;
+            color: #b85c00;
+            margin-bottom: 22px;
+            letter-spacing: 0.5px;
+        }
+        .input-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 18px;
+            border: 1px solid #e67e22;
+            border-radius: 6px;
+            background: #fff;
+            padding: 0 10px;
+        }
+        .input-group input {
+            border: none;
+            outline: none;
+            padding: 10px 8px;
+            flex: 1;
+            font-size: 15px;
+            background: transparent;
+        }
+        .input-group .icon {
+            color: #e67e22;
+            font-size: 1.2em;
+        }
+        .signup-container button {
+            width: 100%;
+            padding: 10px;
+            background: #e67e22;
+            border: none;
+            border-radius: 6px;
+            color: #fff;
+            font-size: 17px;
+            font-weight: 500;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.2s;
+        }
+        .signup-container button:hover {
+            background: #b85c00;
+        }
+        .auth-options {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        .auth-options p {
+            margin: 8px 0;
+            color: #555;
+        }
+        .auth-options a {
+            color: #e67e22;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .auth-options a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-container">
+        <img src="https://img.icons8.com/color/120/000000/books.png" alt="Library Logo" class="signup-logo">
+        <div class="signup-title">LIBRARY</div>
+        <div class="signup-subtitle">MANAGEMENT SYSTEM</div>
+        <form id="signupForm">
+            <div class="input-group">
+                <span class="icon">&#128100;</span>
+                <input type="text" placeholder="Full Name" required>
+            </div>
+            <div class="input-group">
+                <span class="icon">&#128231;</span>
+                <input type="email" placeholder="Email" required>
+            </div>
+            <div class="input-group">
+                <span class="icon">&#128100;</span>
+                <input type="text" placeholder="User Name" required>
+            </div>
+            <div class="input-group">
+                <span class="icon">&#128273;</span>
+                <input type="password" placeholder="Password" required>
+            </div>
+            <div class="input-group">
+                <span class="icon">&#128273;</span>
+                <input type="password" placeholder="Confirm Password" required>
+            </div>
+            <button type="submit">Sign Up</button>
+        </form>
+        <div class="auth-options">
+            <p>Already have an account? <a href="login.html">Login</a></p>
+        </div>
+        <script>
+            document.getElementById('signupForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                var username = document.querySelector('input[type="text"]').value;
+                var password = document.querySelectorAll('input[type="password"]')[0].value;
+                var confirmPassword = document.querySelectorAll('input[type="password"]')[1].value;
+                
+                if (password !== confirmPassword) {
+                    alert("Passwords do not match. Please try again.");
+                    return;
+                }
+                
+                // Store credentials in localStorage
+                localStorage.setItem('savedUsername', username);
+                localStorage.setItem('savedPassword', password);
+                
+                alert('Sign Up Successful! Please login.');
+                window.location.href = 'login.html';
+            });
+        </script>
+    </div>
+</body>
+</html>
